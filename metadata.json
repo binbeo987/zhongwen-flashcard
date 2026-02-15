@@ -1,0 +1,7 @@
+{
+  "name": "Zhongwen Flashcards",
+  "description": "An AI-powered Chinese learning platform with interactive flashcards, HSK levels, and high-quality audio pronunciation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
